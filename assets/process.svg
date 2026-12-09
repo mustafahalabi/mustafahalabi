@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="How an engagement runs: discovery, scope, build with weekly demos and client feedback loops, production with monitoring and reconciliation, then handover with runbooks.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07090D"/>
+      <stop offset="1" stop-color="#0F1720"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#475569"/>
+    </marker>
+    <marker id="arrowG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#34D399"/>
+    </marker>
+    <style>
+      .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .step{font-size:12px;fill:#64748B;letter-spacing:1px}
+      .title{font-size:20px;font-weight:700;fill:#F1F5F9}
+      .sub{font-size:13px;fill:#94A3B8}
+      .box{fill:#111827;stroke:#1F2937;stroke-width:1.5}
+      .hot{stroke:#34D399;stroke-opacity:.7}
+      .loop{fill:none;stroke:#34D399;stroke-width:1.5;stroke-dasharray:5 5;animation:dash 1.2s linear infinite}
+      @keyframes dash{to{stroke-dashoffset:-20}}
+      .lbl{font-size:12px;fill:#34D399}
+      @media (prefers-reduced-motion: reduce){.loop{animation:none}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <!-- connectors -->
+  <g stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)">
+    <path d="M252 150H282"/>
+    <path d="M480 150H510"/>
+    <path d="M708 150H738"/>
+    <path d="M936 150H966"/>
+  </g>
+
+  <!-- feedback loop over Build -->
+  <path class="loop" d="M560 112 C560 50, 660 50, 660 112" marker-end="url(#arrowG)"/>
+  <text x="610" y="48" text-anchor="middle" class="m lbl">weekly demo → client feedback</text>
+
+  <g class="t">
+    <g transform="translate(56 112)">
+      <rect class="box" width="196" height="76" rx="12"/>
+      <text x="18" y="22" class="m step">01</text>
+      <text x="18" y="46" class="title">Discovery</text>
+      <text x="18" y="64" class="sub">real workflows, real data</text>
+    </g>
+    <g transform="translate(284 112)">
+      <rect class="box" width="196" height="76" rx="12"/>
+      <text x="18" y="22" class="m step">02</text>
+      <text x="18" y="46" class="title">Scope</text>
+      <text x="18" y="64" class="sub">risky assumptions first</text>
+    </g>
+    <g transform="translate(512 112)">
+      <rect class="box hot" width="196" height="76" rx="12"/>
+      <text x="18" y="22" class="m step">03</text>
+      <text x="18" y="46" class="title">Build</text>
+      <text x="18" y="64" class="sub">working software weekly</text>
+    </g>
+    <g transform="translate(740 112)">
+      <rect class="box" width="196" height="76" rx="12"/>
+      <text x="18" y="22" class="m step">04</text>
+      <text x="18" y="46" class="title">Production</text>
+      <text x="18" y="64" class="sub">monitoring + reconciliation</text>
+    </g>
+    <g transform="translate(968 112)">
+      <rect class="box" width="176" height="76" rx="12"/>
+      <text x="18" y="22" class="m step">05</text>
+      <text x="18" y="46" class="title">Handover</text>
+      <text x="18" y="64" class="sub">runbooks, health guides</text>
+    </g>
+  </g>
+
+  <text x="600" y="232" text-anchor="middle" class="m step">ONE ENGINEER ACCOUNTABLE FROM THE FIRST CALL TO THE LAST ALERT</text>
+</svg>

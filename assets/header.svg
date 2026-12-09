@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mustafa Halabi, co-founder and senior engineer. I turn messy business data into products that run in production.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07090D"/>
+      <stop offset="1" stop-color="#0F1720"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .name{font-size:64px;font-weight:800;fill:#F8FAFC;letter-spacing:-1.5px}
+      .role{font-size:20px;fill:#94A3B8}
+      .accent{fill:#34D399}
+      .prompt{font-size:20px;fill:#34D399}
+      .cmd{font-size:20px;fill:#E2E8F0}
+      .line{opacity:0;animation:cycle 18s infinite}
+      .l2{animation-delay:3s}.l3{animation-delay:6s}.l4{animation-delay:9s}.l5{animation-delay:12s}.l6{animation-delay:15s}
+      @keyframes cycle{0%{opacity:0;transform:translateY(6px)}2%{opacity:1;transform:translateY(0)}15%{opacity:1}17%{opacity:0}100%{opacity:0}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .pulse{animation:pulse 2s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+      .tag{font-size:13px;fill:#CBD5E1;letter-spacing:.5px}
+      @media (prefers-reduced-motion: reduce){.line{animation:none}.l1{opacity:1}.cursor,.pulse{animation:none}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <!-- status pill -->
+  <g transform="translate(64 52)">
+    <rect width="210" height="30" rx="15" fill="#34D399" fill-opacity="0.1" stroke="#34D399" stroke-opacity="0.35"/>
+    <circle cx="18" cy="15" r="5" class="accent pulse"/>
+    <text x="32" y="20" class="mono tag">BUILD · SHIP · OPERATE</text>
+  </g>
+
+  <text x="62" y="152" class="sans name">Mustafa Halabi</text>
+  <text x="64" y="190" class="sans role">Co-founder, <tspan class="accent">Meritt Dev</tspan>  ·  Senior engineer  ·  Data, platforms &amp; AI</text>
+
+  <!-- terminal line -->
+  <g transform="translate(64 250)">
+    <text class="mono prompt">~/mustafa $</text>
+    <g transform="translate(140 0)">
+      <text class="mono cmd line l1">connect --erp --sftp --crm --shopify  <tspan class="accent">✓ synced</tspan></text>
+      <text class="mono cmd line l2">reconcile --source warehouse  <tspan class="accent">✓ no drift</tspan></text>
+      <text class="mono cmd line l3">ship dashboard --demo friday  <tspan class="accent">✓ client approved</tspan></text>
+      <text class="mono cmd line l4">deploy agent --tools mcp --evals on  <tspan class="accent">✓ live</tspan></text>
+      <text class="mono cmd line l5">match invoices --to purchase-orders  <tspan class="accent">✓ reviewed</tspan></text>
+      <text class="mono cmd line l6">on-call --after-launch  <tspan class="accent">✓ still answering</tspan></text>
+    </g>
+  </g>
+
+  <!-- right side: mini pipeline -->
+  <g transform="translate(860 96)" class="mono">
+    <g fill="none" stroke="#334155" stroke-width="1.5">
+      <path d="M60 20 H120 M180 20 H240" />
+      <path d="M150 40 V80" />
+    </g>
+    <circle r="4" fill="#34D399">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M30 20 H270" />
+    </circle>
+    <g font-size="12" text-anchor="middle">
+      <rect x="0" y="0" width="60" height="40" rx="8" fill="#111827" stroke="#334155"/>
+      <text x="30" y="25" fill="#94A3B8">data</text>
+      <rect x="120" y="0" width="60" height="40" rx="8" fill="#111827" stroke="#34D399" stroke-opacity="0.6"/>
+      <text x="150" y="25" fill="#34D399">build</text>
+      <rect x="240" y="0" width="60" height="40" rx="8" fill="#111827" stroke="#334155"/>
+      <text x="270" y="25" fill="#94A3B8">ship</text>
+      <rect x="110" y="80" width="80" height="40" rx="8" fill="#111827" stroke="#334155"/>
+      <text x="150" y="105" fill="#94A3B8">operate</text>
+    </g>
+  </g>
+</svg>
